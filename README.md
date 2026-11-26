@@ -1,6 +1,6 @@
 # Student Result Management
 
-A student result calculator built with HTML, CSS and JavaScript.
+A student result calculator built with HTML.
 
 ## Run
 
